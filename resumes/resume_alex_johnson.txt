@@ -1,0 +1,5 @@
+Alex Johnson
+DevOps Engineer
+Experience: 5 years automating deployments with Python scripting, Kubernetes and AWS at Cloudware Ltd.
+Skills: Docker, Kubernetes, AWS, Terraform, Bash
+Education: B.Sc in Computer Networks

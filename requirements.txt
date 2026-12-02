@@ -1,0 +1,5 @@
+pypdf
+python-docx
+python-dotenv
+reportlab  # sample resumes only
+pytest     # tests only

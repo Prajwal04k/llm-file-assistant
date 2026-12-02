@@ -1,0 +1,5 @@
+Fatima Khan
+QA Engineer
+Experience: 4 years writing automated tests with Selenium and Python at Testify Inc.
+Skills: Selenium, pytest, Python, Jenkins
+Education: B.Tech in Information Technology

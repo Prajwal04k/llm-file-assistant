@@ -1,0 +1,5 @@
+Jane Smith
+Frontend Developer
+Experience: 4 years building web interfaces with React and TypeScript at Sample Labs.
+Skills: JavaScript, TypeScript, React, CSS
+Education: B.Sc in Information Technology
